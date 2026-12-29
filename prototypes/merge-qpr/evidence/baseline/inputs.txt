@@ -1,0 +1,2 @@
+start	click:640,280
+play	click:560,560 click:640,560 click:720,560 click:600,620 click:680,620 wait:0.5

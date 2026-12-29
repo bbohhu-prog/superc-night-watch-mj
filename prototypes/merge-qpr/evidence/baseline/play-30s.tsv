@@ -1,0 +1,11 @@
+browser	/Applications/Google Chrome.app/Contents/MacOS/Google Chrome
+time	2026-12-13 11:34:26
+render	cheap
+hookless	the game has window.game; its own loop is stepped
+ua	HeadlessChrome/158.0.0.0
+scene	0	hookless
+state	0	hookless	{}
+error	59	Uncaught SecurityError: Failed to execute 'getImageData' on 'CanvasRenderingContext2D': The canvas has been tainted by cross-origin data.
+console	420	Uncaught SecurityError: Failed to execute 'getImageData' on 'CanvasRenderingContext2D': The canvas has been tainted by cross-origin data.
+uncaught	1
+shot	/Users/dou/Documents/Obsidian Vault/交子孵化器/Week5-孵化项目/项目1-游戏SuperC/守夜工作台/prototypes/merge-qpr/evidence/baseline/play-30s.png	214951

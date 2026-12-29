@@ -1,0 +1,53 @@
+# Where each file came from, one entry per file. The door brought these files in as they
+# were, so each one's origin is unknown until you say: ai (with tool), you, cc0, licensed.
+# - path: index.html         # relative to this game's folder
+#   sha256: <its hash>       # the bytes it came in with
+#   origin: unknown          # ai | bought | cc0 | you | outsourced | template | plugin | licensed | code | unknown
+- path: assets/mosquito/armor.png
+  sha256: 53f03d3967c80187e5a2797aa890ff3773d5ee2f9fe12b6ab1f206324c255b47
+  origin: unknown
+- path: assets/mosquito/bomb.png
+  sha256: 07a78d4be310dd80a566cf6f2ebf09a2e155ad36bea7fcb2f197d3028d8db29f
+  origin: unknown
+- path: assets/mosquito/flower.png
+  sha256: ed711928f4d4941ec18e2872797105e06812ef4a623d469e0803005e8bfef96d
+  origin: unknown
+- path: assets/mosquito/house.png
+  sha256: 0f6f6c642f249e27ae5356b5e28eae0d66fdc90264de4f6fd0fa4ff5199cfe81
+  origin: unknown
+- path: assets/mosquito/split.png
+  sha256: 15df9b8662ddd3fd978e650ac0bc2d8cecfb73a954ab3e974f9c99cc0bcf64f3
+  origin: unknown
+- path: assets/room.webp
+  sha256: 9f149cd965f5376fa8521d4ac9a29ce856a61a3e31c03092508c7bb0fb5ab1c0
+  origin: unknown
+- path: game.js
+  sha256: 80ac95806e922f447e8350b37e51489ece3790a16766f7bb21ce9b499bc4a99d
+  origin: unknown
+- path: game.js.bak-20261204
+  sha256: 4197afdf30d100d122ff706316df717991d8ee3ef9e9fcdd78e969d1be6fb662
+  origin: unknown
+- path: game.js.bak-20261204-bosscommander
+  sha256: 519555b9f0d885b38640d687319c814207ca466e84f20239aa520e3cb616bb0c
+  origin: unknown
+- path: game.js.bak-20261204-bubblediamond
+  sha256: 9cb2e0834e3c975df8310ea20efd72b5d2cf1c0c19f1d9736ded605d544c4b1d
+  origin: unknown
+- path: game.js.bak-20261204-bubbleshop
+  sha256: 8a82f8ce32b8aa701a858f0511fffb69030ce6319e0cf51ae482923c8f1c15e9
+  origin: unknown
+- path: game.js.bak-20261204-quota
+  sha256: 114a38a8543c13ceee81e4d793a4c7c107ff42de38b5296dd9e15f99bbac97c8
+  origin: unknown
+- path: game.js.bak-20261204-t4visual
+  sha256: c08da9a073e9d08ce8e2f6ab74b4e29f57138d2fbd8020e722dce9be21098606
+  origin: unknown
+- path: game.js.bak-20261204-t4web
+  sha256: 9f8aca0fe8b63b4a71944e607f38f7f073513223fdfcef2a155018810f605d10
+  origin: unknown
+- path: index.html
+  sha256: cef1920e6017e5c39bf80a227c8f416d5ebfe71ba7359ea6246e17894fff1a56
+  origin: unknown
+- path: style.css
+  sha256: 3ec3830343f1943a5e65e918e43488ff8f59e40cbd0674e7ae25b72290f084f8
+  origin: unknown
